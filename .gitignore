@@ -1,0 +1,7 @@
+# Ignore EVERYTHING by default (private game source)
+*
+
+# Only track public-facing documents
+!.gitignore
+!README.md
+!PRIVACY_POLICY.md
